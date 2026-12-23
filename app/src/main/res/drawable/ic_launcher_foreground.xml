@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Padlock shackle -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:pathData="M41,47 V39 C41,31.5 46.8,26 54,26 C61.2,26 67,31.5 67,39 V47" />
+    <!-- Padlock body -->
+    <path
+        android:fillColor="#1E293B"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3.5"
+        android:pathData="M34,47 H74 C76.8,47 79,49.2 79,52 V76 C79,78.8 76.8,81 74,81 H34 C31.2,81 29,78.8 29,76 V52 C29,49.2 31.2,47 34,47 Z" />
+    <!-- Letter A stylized inside lock -->
+    <path
+        android:strokeColor="#F8FAFC"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M44,72 L54,54 L64,72 M47.5,66.5 H60.5" />
+</vector>

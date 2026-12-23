@@ -1,0 +1,31 @@
+plugins {
+    id("com.android.application")
+}
+
+android {
+    namespace = "com.kelimekilit.app"
+    compileSdk = 35
+
+    defaultConfig {
+        applicationId = "com.kelimekilit.app"
+        minSdk = 24
+        targetSdk = 35
+        versionCode = 3
+        versionName = "3.0"
+    }
+
+    buildTypes {
+        release {
+            isMinifyEnabled = false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_11
+        targetCompatibility = JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+    // Pure Android SDK implementation — zero third-party dependencies required!
+}
